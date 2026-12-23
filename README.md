@@ -82,7 +82,7 @@ py test_oyun.py
 | [son_sinyal.py](son_sinyal.py) | Oyun kuralları, sahne verileri, grafikler ve sesler |
 | [test_oyun.py](test_oyun.py) | Python `unittest` ile otomatik oyun testleri |
 | [Baslat.cmd](Baslat.cmd) | Windows başlatıcısı |
-| [son-sinyal-odev-projesi.code-workspace](son-sinyal-odev-projesi.code-workspace) | Cursor çalışma alanı ve oyunu başlatan görev |
+| [son-sinyal-odev-projesi.code-workspace](son-sinyal-odev-projesi.code-workspace) | Cursor kodu|
 | [menu.png](menu.png) ve üç sahne görseli | Oyun içinden alınan ekran görüntüleri |
 
 **Kurulum sorunu yaşarsan** Windows'ta `py --version` ile Python'u, `py -m tkinter` ile pencere desteğini kontrol et. `py` komutu tanınmazsa `python son_sinyal.py` komutunu dene. Tkinter eksikse Python yükleyicisinde **Modify** üzerinden **Tcl/Tk and IDLE** bileşenini ekle.
