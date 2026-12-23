@@ -4,7 +4,7 @@
 
 Son verici sustu. Küçük bir bakım robotunu yöneterek enerji çekirdeklerini topla, röleleri çalıştır ve yörüngedeki Muhafız'ı yen. Bu üç sahneli platform oyununda her bölüm farklı bir karar vermeni gerektiriyor. İlkinde izleyeceğin rotayı seçiyor, ikincisinde atlayışlarını zamanlıyor, sonuncusunda düşmanın saldırılarını okuyorsun.
 
-![Son Sinyal ana menüsünde robot ve Güneş Vadisi](menu.png)
+![Son Sinyal ana menüsünde robot ve Güneş Vadisi](gorseller/menu.png)
 
 ## Oyunu başlat
 
@@ -17,10 +17,10 @@ Python 3 ve Tkinter yeterli. Oyun grafikleri ve sesleri kod içinde üretir. Ça
 Windows'ta doğrudan `Baslat.cmd` dosyasına da çift tıklayabilirsin. Cursor terminalinden çalıştırmak için oyun klasöründe şu komutu kullan.
 
 ```powershell
-py son_sinyal.py
+py kod/son_sinyal.py
 ```
 
-macOS ve Linux'ta terminal komutu `python3 son_sinyal.py`. Yalnızca kodu ve çalışma alanını indirirsen ikisini aynı klasöre koy. Görseller README için kullanılır ve oyunun çalışması için gerekmez.
+macOS ve Linux'ta terminal komutu `python3 kod/son_sinyal.py`. Yalnızca kodu ve çalışma alanını indirirsen ikisini aynı klasöre koy. Görseller README için kullanılır ve oyunun çalışması için gerekmez.
 
 **İlk atlayış** için D ile sağa koş ve ilk platforma yaklaşınca Boşluk tuşuna bas. Havadayken bir kez daha zıplayabilirsin. X tuşunu basılı tutarsan robot yakınındaki hedefe nişan alır.
 
@@ -28,7 +28,7 @@ macOS ve Linux'ta terminal komutu `python3 son_sinyal.py`. Yalnızca kodu ve ça
 
 | 01 · Güneş Vadisi | 02 · Kristal Geçit | 03 · Yörünge Kalesi |
 | --- | --- | --- |
-| ![Çekirdek toplayan robot](01-gunes-vadisi.png) | ![Hareketli platformlar, lazer ve röle](02-kristal-gecit.png) | ![Muhafız ile son karşılaşma](03-yorunge-kalesi.png) |
+| ![Çekirdek toplayan robot](gorseller/01-gunes-vadisi.png) | ![Hareketli platformlar, lazer ve röle](gorseller/02-kristal-gecit.png) | ![Muhafız ile son karşılaşma](gorseller/03-yorunge-kalesi.png) |
 | Üç büyük sarı çekirdeği toplayıp çıkışa git. Küçük altınlar puan verir. | Üç sarı rölenin üzerine bas. Kesikli sarı çizgi görünürse lazer yakında açılacak. | Muhafızın atışlarından kaçarken ateş et. Canı yarıya düşünce iki ayrı ışınla saldırır. |
 
 İlk iki sahnede bayrağa dokunmak bir kontrol noktası açar ve eksikse bir can kazandırır. Düşünce bir can kaybedip son kontrol noktasına dönersin. Topladıkların korunur. Beş canın da biterse bulunduğun sahneyi yeniden oynayabilirsin.
@@ -70,7 +70,7 @@ Sahneyi baştan başlatınca yalnızca o sahnede kazanılan puanlar sıfırlanı
 ## Testler
 
 ```powershell
-py test_oyun.py
+cd kod && py -m unittest test_oyun.py
 ```
 
 Üç otomatik test, hareket ve atış komutlarıyla oyunun baştan sona bitirilebildiğini, duraklatma sırasında sürenin durduğunu ve kapı ile kontrol noktalarının doğru çalıştığını denetler. Testler pencere açmaz.
@@ -79,10 +79,10 @@ py test_oyun.py
 
 | Dosya | İçerik |
 | --- | --- |
-| [son_sinyal.py](son_sinyal.py) | Oyun kuralları, sahne verileri, grafikler ve sesler |
+| [kod/son_sinyal.py](kod/son_sinyal.py) | Oyun kuralları, sahne verileri, grafikler ve sesler |
 | [test_oyun.py](test_oyun.py) | Python `unittest` ile otomatik oyun testleri |
 | [Baslat.cmd](Baslat.cmd) | Windows başlatıcısı |
 | [son-sinyal-odev-projesi.code-workspace](son-sinyal-odev-projesi.code-workspace) | Cursor kodu|
-| [menu.png](menu.png) ve üç sahne görseli | Oyun içinden alınan ekran görüntüleri |
+| [gorseller/menu.png](gorseller/menu.png) ve üç sahne görseli | Oyun içinden alınan ekran görüntüleri |
 
-**Kurulum sorunu yaşarsan** Windows'ta `py --version` ile Python'u, `py -m tkinter` ile pencere desteğini kontrol et. `py` komutu tanınmazsa `python son_sinyal.py` komutunu dene. Tkinter eksikse Python yükleyicisinde **Modify** üzerinden **Tcl/Tk and IDLE** bileşenini ekle.
+**Kurulum sorunu yaşarsan** Windows'ta `py --version` ile Python'u, `py -m tkinter` ile pencere desteğini kontrol et. `py` komutu tanınmazsa `python kod/son_sinyal.py` komutunu dene. Tkinter eksikse Python yükleyicisinde **Modify** üzerinden **Tcl/Tk and IDLE** bileşenini ekle.
