@@ -11,7 +11,7 @@ Son verici sustu. Küçük bir bakım robotunu yöneterek enerji çekirdeklerini
 Python 3 ve Tkinter yeterli. Oyun grafikleri ve sesleri kod içinde üretir. Çalışırken internet bağlantısı veya ek paket gerekmez.
 
 1. GitHub'da **Code → Download ZIP** seçeneğiyle projeyi indir ve ZIP dosyasını ayıkla.
-2. Cursor IDE'de **Dosya → Dosyadan Çalışma Alanı Aç** seçeneğiyle [son-sinyal-odev-projesi.code-workspace](son-sinyal-odev-projesi.code-workspace) dosyasını aç.
+2. Cursor IDE'de **Dosya → Klasör Aç** seçeneğiyle proje klasörünü aç veya doğrudan **kod/Baslat.cmd** dosyasını çalıştır.
 3. **Ctrl + Shift + B** tuşlarına bas. Ana menü gelince **Enter** ile oyuna başla.
 
 Windows'ta doğrudan `Baslat.cmd` dosyasına da çift tıklayabilirsin. Cursor terminalinden çalıştırmak için oyun klasöründe şu komutu kullan.
@@ -82,7 +82,6 @@ cd kod && py -m unittest test_oyun.py
 | [kod/son_sinyal.py](kod/son_sinyal.py) | Oyun kuralları, sahne verileri, grafikler ve sesler |
 | [test_oyun.py](test_oyun.py) | Python `unittest` ile otomatik oyun testleri |
 | [Baslat.cmd](Baslat.cmd) | Windows başlatıcısı |
-| [son-sinyal-odev-projesi.code-workspace](son-sinyal-odev-projesi.code-workspace) | Cursor kodu|
 | [gorseller/menu.png](gorseller/menu.png) ve üç sahne görseli | Oyun içinden alınan ekran görüntüleri |
 
 **Kurulum sorunu yaşarsan** Windows'ta `py --version` ile Python'u, `py -m tkinter` ile pencere desteğini kontrol et. `py` komutu tanınmazsa `python kod/son_sinyal.py` komutunu dene. Tkinter eksikse Python yükleyicisinde **Modify** üzerinden **Tcl/Tk and IDLE** bileşenini ekle.
